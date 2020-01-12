@@ -35,5 +35,5 @@ New fish are also added to the game which can be caught the same way vanilla fis
 * Arrau Turtle
 * Starshell Turtle
 
-Some of these creatures can be used as bait, they are marked with '¹'.
-Most of these creatures have in-world entities the ones that do not are marked with '²'.
+'¹' can be used as bait.
+'²' does not have in-world entity.
