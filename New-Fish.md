@@ -1,4 +1,4 @@
-New fish are also added to the game which can be caught the same way vanilla fish can. These include
+New fish are also added to the game which can be caught the same way vanilla fish can. These include:
 * Atlantic Cod²
 * Blackfish²
 * Pacific Halibut
@@ -35,5 +35,5 @@ New fish are also added to the game which can be caught the same way vanilla fis
 * Arrau Turtle
 * Starshell Turtle
 
-'¹' can be used as bait.
+'¹' can be used as bait.<br>
 '²' does not have in-world entity.
