@@ -7,4 +7,4 @@ Aquaculture add a new material called Neptunium to the game. You can make tools 
 ## Tools
 **Pickaxe** and **Shovel**: do not have a mining speed penalty when underwater.<br>
 **Bow**: normal arrows fired from it are not impeded underwater.<br>
-**Hoe**: land hoe'd with this item will be instantly hydrated.<br>
+**Hoe**: land hoe'd with this item will always be hydrated.<br>
