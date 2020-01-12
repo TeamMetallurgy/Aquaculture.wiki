@@ -1,19 +1,19 @@
 New fish are also added to the game which can be caught the same way vanilla fish can. These include:
-* Atlantic Cod²
-* Blackfish²
+* Atlantic Cod
+* Blackfish
 * Pacific Halibut
 * Atlantic Halibut
 * Atlantic Herring
-* Pink Salmon²
-* Pollock²
-* Rainbow Trout²
+* Pink Salmon
+* Pollock
+* Rainbow Trout
 * Bayad
 * Boulti
-* Capitaine²
+* Capitaine
 * Synodontis
-* Smallmouth Bass²
+* Smallmouth Bass
 * Bluegill
-* Brown Trout²
+* Brown Trout
 * Carp
 * Catfish
 * Gar
@@ -26,7 +26,7 @@ New fish are also added to the game which can be caught the same way vanilla fis
 * Brown Shrooma
 * Red Shrooma
 * Jellyfish
-* Red Grouper²
+* Red Grouper
 * Tuna
 * Frog²
 * Leech¹²
