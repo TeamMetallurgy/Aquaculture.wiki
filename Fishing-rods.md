@@ -3,7 +3,7 @@ Aquaculture 2 add new fishing rods to the game. You can still use the wooden fis
 # Improved fishing
 Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use worms to increase your chances of catching a fish.
 ### Hooks
-**Iron** and **diamond**: chance to not use durability.<br>
+**Iron** and **Diamond**: chance to not use durability.<br>
 **Gold**: Increased luck.<br>
 **Light**: casts further.<br>
 **Heavy**: casts shorter.<br>
