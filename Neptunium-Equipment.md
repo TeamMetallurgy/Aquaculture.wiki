@@ -1,10 +1,10 @@
 Aquaculture add a new material called Neptunium to the game. You can make tools and armor from Neptunium. This material has various properties when underwater.<p>
 ## Armor
-Helmet: the wearer see underwater.<br>
-Chestpiece: the wearer breathe underwater.<br>
-Leggings: the wearer "fall" underwater.<br>
-Boots: the wearer swim faster.<p>
+**Helmet**: the wearer see underwater.<br>
+**Chestpiece**: the wearer breathe underwater.<br>
+**Leggings**: the wearer "fall" underwater.<br>
+**Boots**: the wearer swim faster.<p>
 ## Tools
-Pickaxe and shovel: do not have a mining speed penalty when underwater.<br>
-Bow: normal arrows fired from it are not impeded underwater.<br>
-Hoe: land hoe'd with this item will be instantly hydrated.<br>
+**Pickaxe **and **Shovel**: do not have a mining speed penalty when underwater.<br>
+**Bow**: normal arrows fired from it are not impeded underwater.<br>
+**Hoe**: land hoe'd with this item will be instantly hydrated.<br>
