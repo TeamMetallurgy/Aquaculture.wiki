@@ -6,5 +6,6 @@ Aquaculture add a new material called Neptunium to the game. You can make tools 
 **Boots**: the wearer swim faster.<p>
 ## Tools
 **Pickaxe** and **Shovel**: do not have a mining speed penalty when underwater.<br>
+**Sword** and **Axe**: deal extra damage underwater.<br>
 **Bow**: normal arrows fired from it are not impeded underwater.<br>
 **Hoe**: land hoe'd with this item will always be hydrated.<br>
