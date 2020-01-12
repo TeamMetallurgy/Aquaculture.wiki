@@ -1,4 +1,4 @@
-New fish are also added to the game which can be caught the same way vanilla fish can. These include:
+Fish are also added to the game which can be caught the same way vanilla fish can. These include:
 * Atlantic Cod
 * Blackfish
 * Pacific Halibut
