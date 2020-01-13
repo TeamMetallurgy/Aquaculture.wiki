@@ -2,6 +2,7 @@ Aquaculture 2 add new fishing rods to the game. You can still use the wooden fis
 
 # Improved fishing
 Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use worms to increase your chances of catching a fish.<p>
+### Fishing Rods
 ![Iron Fishing Rod](https://imgur.com/LXzDNk0.png)<br>
 ![Golden Fishing Rod](https://imgur.com/BPCRBrJ.png)<br>
 ![Diamong Fishing Rod](https://imgur.com/cqb2u4g.png)<br>
@@ -34,3 +35,6 @@ The mods also adds various cosmetic items into the game to customize your fishin
 A dyeable bobber that can be dyed like leather armor.
 ### Fishing line
 A dyeable fishing line that can be dyed like leather armor.
+
+# Tackle Box
+Aquaculture also adds a Tackle Box. In it you can store all of these items and fish bait.
