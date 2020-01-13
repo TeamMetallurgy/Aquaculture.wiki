@@ -11,13 +11,21 @@ Aquaculture add various mechanics that can boost your chances of catching someth
 
 ### Hooks
 **Iron** and **Diamond**: chance to not use durability.<br>
+![Iron Hook](https://imgur.com/WNTyesg.png) ![Diamond Hook](https://imgur.com/aLV41iH.png)<br>
 **Gold**: Increased luck.<br>
+![Gold Hook](https://imgur.com/rKY3ued.png)<br>
 **Light**: casts further.<br>
+![Light Hook](https://imgur.com/uVpPvSm.png)<br>
 **Heavy**: casts shorter.<br>
+![Heavy Hook](https://imgur.com/HmLO9Qe.png)<br>
 **Double**: chance to catch two things.<br>
+![Double Hook](https://imgur.com/ovMpO7z.png)<br>
 **Redstone**: longer opportunity to reel in a fish.<br>
+![Redstone Hook](https://imgur.com/b5ndqO5.png)<br>
 **Note**: audible alert when a fish is approaching.<br>
+![Note Hook](https://imgur.com/CEatexV.png)<br>
 **Netherstar**: chance to not use durability and increased luck.<br>
+![Nether Star Hook](https://imgur.com/4dvRWzk.png)
 
 # Cosmetics
 The mods also adds various cosmetic items into the game to customize your fishing rods.
