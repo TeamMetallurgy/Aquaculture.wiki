@@ -25,7 +25,8 @@ Aquaculture add various mechanics that can boost your chances of catching someth
 **Note**: audible alert when a fish is approaching.<br>
 ![Note Hook](https://imgur.com/CEatexV.png)<br>
 **Netherstar**: chance to not use durability and increased luck.<br>
-![Nether Star Hook](https://imgur.com/4dvRWzk.png)
+![Nether Star Hook](https://imgur.com/4dvRWzk.png)<br>
+[Hooks](https://imgur.com/a/ISmLvEa)
 
 # Cosmetics
 The mods also adds various cosmetic items into the game to customize your fishing rods.
