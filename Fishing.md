@@ -37,4 +37,5 @@ A dyeable bobber that can be dyed like leather armor.
 A dyeable fishing line that can be dyed like leather armor.
 
 # Tackle Box
-Aquaculture also adds a Tackle Box. In it you can store all of these items and fish bait.
+Aquaculture also adds a Tackle Box. In it you can store all of these items and fish bait.<br>
+![Tackle Box GUI](https://imgur.com/43x5FS3.png)
