@@ -71,7 +71,7 @@ Fish are also added to the game which can be caught the same way vanilla fish ca
 * Brown Shrooma
 ![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/brown_shrooma.png)
 * Red Shrooma
-![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/red_shrooma.png)<p>
+![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/red_shrooma.png)<p><p>
 
 
 
