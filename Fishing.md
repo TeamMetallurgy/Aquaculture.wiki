@@ -40,10 +40,14 @@ Bait includes:
 # Cosmetics
 The mods also adds various cosmetic items into the game to customize your fishing rods.
 ### Bobber
-A dyeable bobber that can be dyed like leather armor.
+A dyeable bobber that can be dyed like leather armor.<br>
+![Bobber](https://imgur.com/BiyjS2P.png)
 ### Fishing line
-A dyeable fishing line that can be dyed like leather armor.
+A dyeable fishing line that can be dyed like leather armor.<br>
+![Fishing Line](https://imgur.com/i2kcZQd.png)
 
 # Tackle Box
 Aquaculture also adds a Tackle Box. In it, you can store all of these items and fish bait.<br>
-![Tackle Box GUI](https://imgur.com/43x5FS3.png)
+![Tackle Box](https://imgur.com/qbJFNNA.png)<br>
+![Tackle Box GUI](https://imgur.com/BiEPpDa.png)
+[https://imgur.com/a/9vRaqor](link)
