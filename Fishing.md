@@ -1,7 +1,7 @@
 Aquaculture 2 add new fishing rods to the game. You can still use the wooden fishing rod, but the new fishing rods add various mechanics that improve your fishing capabilities. 
 
 # Improved fishing
-Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use worms to increase your chances of catching a fish.<p>
+Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use bait to increase your chances of catching a fish.<p>
 ### Fishing Rods
 ![Iron Fishing Rod](https://imgur.com/LXzDNk0.png)<br>
 ![Golden Fishing Rod](https://imgur.com/BPCRBrJ.png)<br>
