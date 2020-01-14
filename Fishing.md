@@ -50,4 +50,4 @@ A dyeable fishing line that can be dyed like leather armor.<br>
 Aquaculture also adds a Tackle Box. In it, you can store all of these items and fish bait.<br>
 ![Tackle Box](https://imgur.com/qbJFNNA.png)<br>
 ![Tackle Box GUI](https://imgur.com/BiEPpDa.png)<br>
-[https://imgur.com/a/9vRaqor](link)
+[Link](https://imgur.com/a/9vRaqor)
