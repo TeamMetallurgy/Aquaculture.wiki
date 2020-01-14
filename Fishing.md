@@ -2,6 +2,14 @@ Aquaculture 2 add new fishing rods to the game. You can still use the wooden fis
 
 # Improved fishing
 Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use bait to increase your chances of catching a fish.<p>
+Bait includes:
+* Worms
+![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/worm.png)
+* Minnow
+![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/minnow.png)
+* Leech
+![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/leech.png)
+
 ### Fishing Rods
 ![Iron Fishing Rod](https://imgur.com/LXzDNk0.png)<br>
 ![Golden Fishing Rod](https://imgur.com/BPCRBrJ.png)<br>
