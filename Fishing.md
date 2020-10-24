@@ -8,7 +8,7 @@ Bait includes:
 * Minnow
 ![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/minnow.png)
 * Leech
-![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/leech.png)
+![](https://raw.githubusercontent.com/TeamMetallurgy/Aquaculture/master/src/main/resources/assets/aquaculture/textures/item/leech.png)<br>
 You can obtain Leeches and Minnows by fishing, and Worms in a worm farm.
 
 
