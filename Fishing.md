@@ -30,7 +30,7 @@ The only difference between the rods is different durability.<br>
 ![Light Hook](https://imgur.com/uVpPvSm.png)<br>
 **Heavy**: casts shorter.<br>
 ![Heavy Hook](https://imgur.com/HmLO9Qe.png)<br>
-**Double**: chance to catch two things.<br>
+**Double**: chance to catch two things. _(10%)_<br>
 ![Double Hook](https://imgur.com/ovMpO7z.png)<br>
 **Redstone**: longer opportunity to reel in a fish.<br>
 ![Redstone Hook](https://imgur.com/b5ndqO5.png)<br>
