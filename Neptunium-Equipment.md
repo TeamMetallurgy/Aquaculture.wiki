@@ -1,5 +1,5 @@
 Aquaculture add a new material called Neptunium to the game. You can make tools and armor from Neptunium. This material has various properties when underwater.<p>
-You can obtain this equipment by one of two ways, you can craft the equipment using Neptunium Ingots just like any other in the game, or finding it in an unopened Neptunium Chest, both of which you can get by fishing up.
+You can obtain this equipment, or Neptunium Ingots to craft it yourself, by getting it from Neptune's Bounty. Neptune's Bounty is rare treasure loot. _(Luck of the Sea enchantment increases the chance of getting Neptune's Bounty)_
 
 ## Armor
 **Helmet**: the wearer sees better underwater.<br>
