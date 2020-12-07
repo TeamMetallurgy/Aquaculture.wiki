@@ -13,7 +13,7 @@ You can obtain Leeches and Minnows by fishing, and Worms in a [worm farm](https:
 
 
 ### Fishing Rods
-The only difference between the rods is different durability.
+The only difference between the rods is different durability.<br>
 ![Iron Fishing Rod](https://imgur.com/LXzDNk0.png)<br>
 ![Golden Fishing Rod](https://imgur.com/BPCRBrJ.png)<br>
 ![Diamong Fishing Rod](https://imgur.com/cqb2u4g.png)<br>
