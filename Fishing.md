@@ -1,4 +1,4 @@
-Aquaculture 2 add new fishing rods to the game. You can still use the wooden fishing rod, but the new fishing rods add various mechanics that improve your fishing capabilities. 
+Aquaculture 2 add new fishing rods to the game. You can still use the vanilla wooden fishing rod and modded fishing rods to catch Aquaculture fish. But only the Aquaculture fishing rods are able to get equipment attached, that adds various mechanics that improve your fishing capabilities. 
 
 # Improved fishing
 Aquaculture add various mechanics that can boost your chances of catching something while your line is cast, for example, bait. You can use use bait to increase your chances of catching a fish.<p>
@@ -13,6 +13,7 @@ You can obtain Leeches and Minnows by fishing, and Worms in a [worm farm](https:
 
 
 ### Fishing Rods
+The only difference between the rods is different durability.
 ![Iron Fishing Rod](https://imgur.com/LXzDNk0.png)<br>
 ![Golden Fishing Rod](https://imgur.com/BPCRBrJ.png)<br>
 ![Diamong Fishing Rod](https://imgur.com/cqb2u4g.png)<br>
