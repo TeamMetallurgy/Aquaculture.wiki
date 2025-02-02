@@ -51,7 +51,7 @@ A dyeable fishing line that can be dyed like leather armor.<br>
 
 # Tackle Box
 Aquaculture also adds a Tackle Box. In it, you can store all of these items and fish bait.<br>
-The Tackle Box is also where you can attatch equipment to the fishing rods<br>
+The Tackle Box is also where you can attach equipment to the fishing rods<br>
 *The top corner items can be either, Green Dye, Algae or Kelp<br>
 ![Tackle Box](https://imgur.com/qbJFNNA.png)<br>
 ![Tackle Box GUI](https://imgur.com/BiEPpDa.png)<br>
